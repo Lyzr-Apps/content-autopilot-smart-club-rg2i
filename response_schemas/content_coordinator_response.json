@@ -1,0 +1,62 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "69996670e3502b03b1c6e03d",
+  "description": "Orchestrates the content generation workflow \u2014 routes campaign brief to strategy and writing agents, aggregates final polished LinkedIn post for user review",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "strategy_summary": {
+      "messaging_angles": [
+        {
+          "angle": "string",
+          "rationale": "string"
+        }
+      ],
+      "tone_directives": "string",
+      "content_structure": "string"
+    },
+    "posts": [
+      {
+        "variation_number": "number",
+        "variation_label": "string",
+        "post_content": "string",
+        "character_count": "number",
+        "hashtags": [
+          "string"
+        ],
+        "hook_used": "string",
+        "cta_used": "string"
+      }
+    ],
+    "total_variations": "number",
+    "quality_notes": "string"
+  },
+  "example_response": {
+    "strategy_summary": {
+      "messaging_angles": [
+        {
+          "angle": "sample string",
+          "rationale": "sample string"
+        }
+      ],
+      "tone_directives": "sample string",
+      "content_structure": "sample string"
+    },
+    "posts": [
+      {
+        "variation_number": 0,
+        "variation_label": "sample string",
+        "post_content": "sample string",
+        "character_count": 0,
+        "hashtags": [
+          "sample string"
+        ],
+        "hook_used": "sample string",
+        "cta_used": "sample string"
+      }
+    ],
+    "total_variations": 0,
+    "quality_notes": "sample string"
+  }
+}

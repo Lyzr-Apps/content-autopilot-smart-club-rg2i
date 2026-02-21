@@ -1,0 +1,16 @@
+{
+  "manager": {
+    "name": "Content Coordinator",
+    "agent_id": "69996670e3502b03b1c6e03d"
+  },
+  "sub_agents": [
+    {
+      "name": "Strategy Analyst Agent",
+      "agent_id": "6999665b1b86f70befdb248f"
+    },
+    {
+      "name": "Content Writer Agent",
+      "agent_id": "6999665b0fc64800c899bce7"
+    }
+  ]
+}

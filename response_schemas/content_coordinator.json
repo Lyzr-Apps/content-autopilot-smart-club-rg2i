@@ -1,0 +1,19 @@
+{
+  "agent_name": "Content Coordinator",
+  "agent_id": "69996670e3502b03b1c6e03d",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_manager": true,
+  "managed_agents": ["6999665b1b86f70befdb248f", "6999665b0fc64800c899bce7"],
+  "response_schema": {
+    "strategy_summary": {
+      "messaging_angles": [{"angle": "string", "rationale": "string"}],
+      "tone_directives": "string",
+      "content_structure": "string"
+    },
+    "posts": [{"variation_number": "number", "variation_label": "string", "post_content": "string", "character_count": "number", "hashtags": ["string"], "hook_used": "string", "cta_used": "string"}],
+    "total_variations": "number",
+    "quality_notes": "string"
+  }
+}

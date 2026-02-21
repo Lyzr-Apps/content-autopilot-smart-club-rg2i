@@ -1,0 +1,12 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "6999665b0fc64800c899bce7",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_sub_agent": true,
+  "response_schema": {
+    "posts": [{"variation_number": "number", "variation_label": "string", "post_content": "string", "character_count": "number", "hashtags": ["string"], "hook_used": "string", "cta_used": "string"}],
+    "total_variations": "number"
+  }
+}

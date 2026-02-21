@@ -1,0 +1,16 @@
+{
+  "agent_name": "Strategy Analyst Agent",
+  "agent_id": "6999665b1b86f70befdb248f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "is_sub_agent": true,
+  "response_schema": {
+    "messaging_angles": [{"angle": "string", "rationale": "string"}],
+    "audience_hooks": ["string"],
+    "tone_directives": "string",
+    "cta_recommendations": ["string"],
+    "content_structure": "string",
+    "summary": "string"
+  }
+}
